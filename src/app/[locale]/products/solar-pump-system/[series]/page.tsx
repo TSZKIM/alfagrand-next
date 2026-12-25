@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SolarSeriesPage from "@/components/product-pages/SolarSeriesPage";
 import { SOLAR_SERIES_MAP, ALL_SOLAR_SLUGS } from "@/data/solar-pump-models";
@@ -56,7 +55,6 @@ export default async function SolarPumpSeriesPage({ params }: Props) {
 
   return (
     <>
-      <Navbar />
       <SolarSeriesPage data={data} locale={locale} basePath={basePath} />
       <Footer locale={locale} />
     </>
