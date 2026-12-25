@@ -313,7 +313,7 @@ export default function SolarSeriesPage({ data, locale, basePath }: { data: Sola
       {/* ════════ ⑥ FAQ ════════ */}
       {(() => {
         const faqItems = [
-          { q: "What is the maximum well depth this pump can handle?", a: `This series can handle up to ${Math.max(...data.models.map(m => m.maxHead))}m total dynamic head.` },
+          { q: "What is the maximum well depth this pump can handle?", a: `The highest listed model maximum head is ${Math.max(...data.models.map(m => m.maxHead))}m.` },
           { q: "Can it run without batteries?", a: "Yes, all our solar pumps can run directly from solar panels through the MPPT controller without batteries. AC/DC models support grid backup." },
           { q: "How many solar panels do I need?", a: `Panel requirements vary by model from ${data.models[0].panels} to ${data.models[data.models.length - 1].panels}.` },
           { q: "What is the warranty period?", a: "Standard warranty is 2-3 years depending on the model and market. Extended warranty options are available for volume orders." },
@@ -340,7 +340,7 @@ export default function SolarSeriesPage({ data, locale, basePath }: { data: Sola
           <h2 className="text-xl font-bold uppercase tracking-wide mb-6">Frequently Asked Questions</h2>
           <div className="space-y-3">
             {[
-              { q: "What is the maximum well depth this pump can handle?", a: `This series can handle up to ${Math.max(...data.models.map(m => m.maxHead))}m total dynamic head. The actual well depth depends on the water level and required pressure at the surface.` },
+              { q: "What is the maximum well depth this pump can handle?", a: `The highest listed model maximum head is ${Math.max(...data.models.map(m => m.maxHead))}m. The actual well depth depends on the water level and required pressure at the surface.` },
               { q: "Can it run without batteries?", a: "Yes, all our solar pumps can run directly from solar panels through the MPPT controller without batteries. For AC/DC models, grid power can be used as backup." },
               { q: "How many solar panels do I need?", a: `Panel requirements vary by model from ${data.models[0].panels} to ${data.models[data.models.length - 1].panels}. Check the specifications table for your selected model.` },
               { q: "What is the warranty period?", a: "Standard warranty is 2-3 years depending on the model and market. Extended warranty options are available for volume orders." },
