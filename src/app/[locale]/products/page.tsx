@@ -88,7 +88,7 @@ const productCategories = [
     name: "SOLAR PUMP SYSTEM",
     slug: "solar-pump-system",
     shortDesc: "Eco-friendly solar pumping solution for irrigation and remote water supply.",
-    image: "/images/products/solar-pump-system.png",
+    image: "/images/solar/products/solar-category-pumps.png",
   },
   {
     id: 6,
