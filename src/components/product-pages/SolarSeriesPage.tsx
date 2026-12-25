@@ -113,7 +113,7 @@ export default function SolarSeriesPage({ data, locale, basePath }: { data: Sola
   return (
     <>
     <Navbar quoteHref={`/contact?product=solar&model=${encodeURIComponent(selectedModel.model)}`} />
-    </><main className="bg-bg-primary text-white min-h-screen">
+    <main className="bg-bg-primary text-white min-h-screen">
 
       {/* ════════ ① HERO ════════ */}
       <section className="relative overflow-hidden text-white" style={{ background: "radial-gradient(circle at 70% 35%, #174b67 0%, #071a28 46%, #041018 100%)" }}>
