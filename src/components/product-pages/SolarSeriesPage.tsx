@@ -209,9 +209,9 @@ export default function SolarSeriesPage({ data, locale, basePath }: { data: Sola
                 )}
               </div>
               <div className="overflow-x-auto">
-                <table className="w-full text-sm">
+                <table className="w-full text-base">
                   <thead>
-                    <tr className="bg-bg-primary text-left text-text-secondary text-xs uppercase tracking-wider">
+                    <tr className="bg-bg-primary text-left text-text-secondary text-sm uppercase tracking-wider">
                       <th className="px-5 py-3 w-10"></th>
                       <th className="px-5 py-3">Model</th>
                       <th className="px-5 py-3">Power</th>
@@ -228,7 +228,7 @@ export default function SolarSeriesPage({ data, locale, basePath }: { data: Sola
                         key={m.model}
                         onClick={() => setSelectedModel(m)}
                         className={`border-t border-border-default cursor-pointer transition-colors hover:bg-bg-primary ${
-                          m.model === selectedModel.model ? "bg-[#e6f7f6] border-l-2 border-l-[#00b8ad]" : ""
+                          m.model === selectedModel.model ? "bg-[#0b2930] border-l-2 border-l-[#00b8ad]" : ""
                         }`}
                       >
                         <td className="px-5 py-3">
