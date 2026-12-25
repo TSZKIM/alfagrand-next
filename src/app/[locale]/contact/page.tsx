@@ -5,7 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { locales, defaultLocale } from "../config";
 
-type Props = { params: Promise<{ locale: string }> };
+type Props = { params: Promise<{ locale: string }>; searchParams: Promise<{ model?: string | string[]; product?: string | string[] }> };
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -37,7 +37,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-export default async function ContactPage({ params }: Props) {
+export default async function ContactPage({ params, searchParams }: Props) {
+  const query = await searchParams;
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("contact");
@@ -107,7 +108,7 @@ export default async function ContactPage({ params }: Props) {
                       <div>
                         <label className="block text-sm text-text-secondary mb-2">{t("labels.product")}</label>
                         <select
-                          name="product"
+                          name="product" defaultValue={query.product === "solar" ? "solar" : ""}
                           className="w-full bg-white/5 border border-border-emphasis rounded-lg px-4 py-3 text-white focus:outline-none focus:border-accent-cyan/50 transition-colors"
                         >
                           <option value="" className="bg-bg-secondary">{t("products.select")}</option>
@@ -128,7 +129,7 @@ export default async function ContactPage({ params }: Props) {
                     <div>
                       <label className="block text-sm text-text-secondary mb-2">{t("labels.message")}</label>
                       <textarea
-                        name="message"
+                        name="message" defaultValue={typeof query.model === "string" ? "Model: " + query.model.slice(0, 100) : ""}
                         rows={5}
                         className="w-full bg-white/5 border border-border-emphasis rounded-lg px-4 py-3 text-white placeholder-white/30 focus:outline-none focus:border-accent-cyan/50 transition-colors resize-none"
                       />
