@@ -347,7 +347,7 @@ export default function SolarSeriesPage({ data, locale, basePath }: { data: Sola
               { q: "Can I get OEM branding?", a: "Yes, ALFAGRAND offers full OEM/ODM service including custom branding, packaging, cable length, and voltage configurations." },
             ].map((faq, idx) => (
               <details key={idx} className="group bg-bg-primary border border-border-default rounded-xl overflow-hidden">
-                <summary className="flex items-center justify-between gap-4 p-5 cursor-pointer hover:bg-[#eef3f5] transition-colors list-none">
+                <summary className="flex items-center justify-between gap-4 p-5 cursor-pointer hover:bg-[#0b2930] transition-colors list-none">
                   <span className="text-sm font-medium text-white pr-8">{faq.q}</span>
                   <ChevronDown className="w-5 h-5 text-text-secondary shrink-0 group-open:rotate-180 transition-transform" />
                 </summary>
