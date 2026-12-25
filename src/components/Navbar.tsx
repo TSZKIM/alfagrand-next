@@ -24,7 +24,7 @@ const localeLabels: Record<string, string> = {
   ru: "Русский",
 };
 
-export default function Navbar() {
+export default function Navbar({ quoteHref = "/contact" }: { quoteHref?: string }) {
   const locale = useLocale();
   const t = useTranslations();
   const pathname = usePathname();
@@ -154,7 +154,7 @@ export default function Navbar() {
 
           {/* CTA Button */}
           <Link
-            href="/contact"
+            href={quoteHref}
             className={`ml-2 px-3 xl:px-4 py-2 text-xs lg:text-sm font-semibold rounded-lg transition-all duration-300 whitespace-nowrap ${
               isActive("/contact")
                 ? "ring-2 ring-accent-cyan/50"
@@ -237,7 +237,7 @@ export default function Navbar() {
 
             {/* Mobile CTA */}
             <Link
-              href="/contact"
+              href={quoteHref}
               onClick={() => setMobileOpen(false)}
               className="mt-2 px-4 py-3 text-center text-sm font-semibold rounded-lg"
               style={{
