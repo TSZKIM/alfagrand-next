@@ -366,13 +366,13 @@ export default function SolarSeriesPage({ data, locale, basePath }: { data: Sola
               <p className="text-sm text-[#a7c6d0]">Contact our sales team for pricing, technical specifications, and OEM options.</p>
             </div>
             <div className="flex flex-wrap items-center gap-3 justify-center">
-              <Link href={`${basePath}/contact`} className="inline-flex items-center gap-2 px-6 py-3 rounded text-white text-sm font-bold bg-gradient-to-r from-[#00b8ad] to-[#029a93] hover:opacity-90 transition-all shadow-lg">
+              <Link href={`${basePath}/contact?product=solar&model=${encodeURIComponent(selectedModel.model)}`} className="inline-flex items-center gap-2 px-6 py-3 rounded text-white text-sm font-bold bg-gradient-to-r from-[#00b8ad] to-[#029a93] hover:opacity-90 transition-all shadow-lg">
                 Request a Quote
               </Link>
               <a href="https://wa.me/8618657933982" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-6 py-3 rounded text-white text-sm font-bold bg-[#0c7b55] hover:bg-[#1fae70] transition-all border border-[#1fae70]">
                 WhatsApp Inquiry
               </a>
-              <Link href={`${basePath}/contact`} className="inline-flex items-center gap-2 px-6 py-3 rounded border border-[#9fb8c2] text-white text-sm font-bold hover:border-white transition-all">
+              <Link href={`${basePath}/contact?product=solar&model=${encodeURIComponent(selectedModel.model)}`} className="inline-flex items-center gap-2 px-6 py-3 rounded border border-[#9fb8c2] text-white text-sm font-bold hover:border-white transition-all">
                 OEM & ODM Options
               </Link>
             </div>
