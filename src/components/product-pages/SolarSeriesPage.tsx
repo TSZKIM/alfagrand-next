@@ -4,6 +4,7 @@ import { useState, useMemo } from "react";
 import Link from "next/link";
 import { ArrowRight, ChevronDown, Star, CheckCircle, HeadphonesIcon, Target, Download } from "lucide-react";
 import type { SolarSeriesData, SolarModel } from "@/data/solar-pump-models";
+import Navbar from "../Navbar";
 
 /* ─── Helpers ─── */
 const SOLAR = (name: string) => `/images/solar/${name}`;
@@ -110,7 +111,9 @@ export default function SolarSeriesPage({ data, locale, basePath }: { data: Sola
   const visible = expanded ? filtered : filtered.slice(0, 9);
 
   return (
-    <main className="bg-bg-primary text-white min-h-screen">
+    <>
+    <Navbar quoteHref={`/contact?product=solar&model=${encodeURIComponent(selectedModel.model)}`} />
+    </><main className="bg-bg-primary text-white min-h-screen">
 
       {/* ════════ ① HERO ════════ */}
       <section className="relative overflow-hidden text-white" style={{ background: "radial-gradient(circle at 70% 35%, #174b67 0%, #071a28 46%, #041018 100%)" }}>
@@ -403,5 +406,6 @@ export default function SolarSeriesPage({ data, locale, basePath }: { data: Sola
       </section>
 
     </main>
+        </>
   );
 }
